@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniTools GR — Δωρεάν online εργαλεία</title>
+<meta name="description" content="Δωρεάν online εργαλεία για ποσοστά, εκπτώσεις, ΦΠΑ και ωρομίσθιο.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><h1>MiniTools GR</h1><p>Απλά δωρεάν εργαλεία, χωρίς εγγραφή.</p></div></header>
+<main class="wrap">
+<section class="grid">
+<article class="card">
+<h2>Υπολογισμός έκπτωσης</h2>
+<label>Αρχική τιμή (€)<input id="price" type="number" min="0" step="0.01" placeholder="100"></label>
+<label>Έκπτωση (%)<input id="discount" type="number" min="0" max="100" step="0.1" placeholder="20"></label>
+<button onclick="discountCalc()">Υπολόγισε</button>
+<div id="discountResult" class="result"></div>
+</article>
+
+<article class="card">
+<h2>Υπολογισμός ΦΠΑ</h2>
+<label>Καθαρή τιμή (€)<input id="net" type="number" min="0" step="0.01" placeholder="100"></label>
+<label>ΦΠΑ (%)<input id="vat" type="number" min="0" step="0.1" value="24"></label>
+<button onclick="vatCalc()">Υπολόγισε</button>
+<div id="vatResult" class="result"></div>
+</article>
+
+<article class="card">
+<h2>Ωρομίσθιο</h2>
+<label>Μηνιαίο εισόδημα (€)<input id="salary" type="number" min="0" step="0.01" placeholder="800"></label>
+<label>Ώρες εργασίας / εβδομάδα<input id="hours" type="number" min="0" step="0.5" placeholder="40"></label>
+<button onclick="hourCalc()">Υπολόγισε</button>
+<div id="hourResult" class="result"></div>
+</article>
+
+<article class="card">
+<h2>Ποσοστό ενός αριθμού</h2>
+<label>Αριθμός<input id="num" type="number" step="0.01" placeholder="250"></label>
+<label>Ποσοστό (%)<input id="pct" type="number" step="0.1" placeholder="15"></label>
+<button onclick="pctCalc()">Υπολόγισε</button>
+<div id="pctResult" class="result"></div>
+</article>
+</section>
+<section class="info">
+<h2>Γιατί υπάρχει αυτή η σελίδα;</h2>
+<p>Στόχος είναι να δημιουργηθεί ένα χρήσιμο δωρεάν site με πραγματικές επισκέψεις. Αργότερα μπορούν να προστεθούν περισσότερα εργαλεία και, εφόσον εγκριθεί ο ιστότοπος, νόμιμες διαφημίσεις.</p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 MiniTools GR</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
